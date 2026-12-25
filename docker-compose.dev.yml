@@ -1,0 +1,15 @@
+# Development overrides: bind-mount source code & expose hot-reload
+# Usage: `docker compose -f docker-compose.yml -f docker-compose.dev.yml up`
+
+services:
+  api:
+    volumes:
+      - ./src:/app/src:ro
+      - ./data:/app/data
+      - ./logs:/app/logs
+    command: ["uvicorn", "docsbot.api.main:app", "--host", "0.0.0.0", "--port", "8000", "--reload"]
+
+  ui:
+    volumes:
+      - ./ui:/app/ui:ro
+    command: ["streamlit", "run", "ui/chat.py", "--server.port=8501", "--server.address=0.0.0.0"]

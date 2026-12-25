@@ -1,0 +1,4 @@
+# Streamlit UI dependencies
+-r base.txt
+streamlit>=1.38.0
+requests>=2.32.0

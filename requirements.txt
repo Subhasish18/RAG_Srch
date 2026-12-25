@@ -1,0 +1,5 @@
+# Core runtime & optional convenience install pointing to modular requirement files.
+# For PEP 621 installs, prefer: `pip install -e ".[all]"`
+-r requirements/base.txt
+-r requirements/ui.txt
+-r requirements/eval.txt

@@ -1,0 +1,10 @@
+# Qdrant configuration overrides for DocsBot (Stage 1 / Stage 5)
+# Docs: https://qdrant.tech/documentation/guides/configuration/
+log_level: INFO
+
+service:
+  enable_tls: false
+  max_request_size_mb: 32
+
+storage:
+  on_disk_payload: true

@@ -1,0 +1,7 @@
+name: hybrid_rrf_rerank
+description: Dense + BM25 + RRF (top 20) followed by local cross-encoder reranking (keep 5)
+mode: hybrid_rrf_rerank
+top_k_initial: 20
+top_k_final: 5
+rrf_k: 60
+use_reranker: true

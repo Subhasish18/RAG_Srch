@@ -1,0 +1,6 @@
+name: dense_only
+description: Stage 2 baseline — dense vector search only (BAAI/bge-small-en-v1.5)
+mode: dense_only
+top_k_initial: 5
+top_k_final: 5
+use_reranker: false

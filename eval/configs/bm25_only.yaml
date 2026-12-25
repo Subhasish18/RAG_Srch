@@ -1,0 +1,6 @@
+name: bm25_only
+description: Sparse lexical search only (Qdrant/bm25)
+mode: bm25_only
+top_k_initial: 5
+top_k_final: 5
+use_reranker: false

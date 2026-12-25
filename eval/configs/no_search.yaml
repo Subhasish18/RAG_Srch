@@ -1,0 +1,4 @@
+name: no_search
+description: Control run without retrieval to check whether model relies on memory vs. docs
+mode: no_search
+use_reranker: false

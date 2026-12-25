@@ -1,0 +1,46 @@
+# Git & Docs
+.git
+.gitignore
+.github
+docs
+RAG support agent project plan.*
+README.md
+CHANGELOG.md
+CONTRIBUTING.md
+SECURITY.md
+LICENSE
+
+# Python & Environments
+__pycache__
+*.py[cod]
+*$py.class
+.venv
+venv
+.pytest_cache
+.mypy_cache
+.ruff_cache
+htmlcov
+.coverage
+
+# Secrets & Local State
+.env
+.env.*
+!.env.example
+data/raw
+data/processed
+data/cache
+data/storage
+data/feedback
+logs
+*.db
+*.sqlite*
+
+# Tests & Eval Results
+tests
+eval/results
+
+# IDE & OS
+.vscode
+.idea
+.DS_Store
+Thumbs.db
