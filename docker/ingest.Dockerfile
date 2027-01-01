@@ -1,7 +1,7 @@
 # One-shot Dockerfile placeholder for running FastAPI docs ingestion in isolation
 # TODO (Stage 5): Wire CLI flags for --source-dir, --collection, and --recreate.
 
-FROM python:3.11-slim AS runtime
+FROM python:3.15-slim AS runtime
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1
